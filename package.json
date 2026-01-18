@@ -1,0 +1,31 @@
+{
+  "name": "@lumenbro/zk-sequencer",
+  "version": "0.1.0",
+  "description": "Light/Full sequencer for Stellar ZK L2 mesh network",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:light": "node dist/index.js --mode light",
+    "start:full": "node dist/index.js --mode full",
+    "test": "node test/sequencer.test.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": ["stellar", "zk", "l2", "sequencer", "mesh"],
+  "license": "MIT",
+  "dependencies": {
+    "circomlibjs": "^0.1.7",
+    "snarkjs": "^0.7.0",
+    "level": "^8.0.0",
+    "events": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
